@@ -23,7 +23,7 @@ Biblioteca C++ para o Raspberry Pi Pico W que encapsula a comunicação com o se
 2. No `CMakeLists.txt` principal, inclua a subpasta e vincule a biblioteca ao seu executável:
 
 ```cmake
-add_subdirectory(Mpu6050/src)
+add_subdirectory(Mpu6050)
 
 add_executable(seu_programa
     main.cpp
